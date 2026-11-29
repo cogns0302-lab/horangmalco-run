@@ -308,7 +308,7 @@ function renderRec() { setTimeout(revealObserve, 0);
 }
 
 /* 공식몰: 모델 상품·소개 페이지 → 없으면 공식몰 검색 → 그래도 없으면 브랜드 공식 사이트 */
-const SHOP_SEARCH = { nike: 'https://www.nike.com/kr/w?q=', adidas: 'https://www.adidas.co.kr/search?q=', asics: 'https://www.asics.co.kr/goods/search?search_text=', nb: 'https://www.nbkorea.com/product/searchResult.action?schWord=', saucony: 'https://www.saucony.co.kr/product/search.html?keyword=', ua: 'https://www.underarmour.co.kr/ko-kr/search/?q=', puma: 'https://kr.puma.com/kr/ko/search?q=', decathlon: 'https://www.decathlon.co.kr/search?Ntt=' };
+const SHOP_SEARCH = { nike: 'https://www.nike.com/kr/w?q=', adidas: 'https://www.adidas.co.kr/search?q=', asics: 'https://www.asics.co.kr/goods/search?search_text=', nb: 'https://www.nbkorea.com/product/searchResult.action?schWord=', saucony: 'https://www.saucony.co.kr/product/search.html?keyword=', ua: 'https://www.underarmour.co.kr/ko-kr/search/?q=', puma: 'https://kr.puma.com/kr/ko/search?q=', decathlon: 'https://www.decathlon.co.kr/search?Ntt=', salomon: 'https://salomon.co.kr/search?type=product&q=' };
 const KR_SHOP = ['nike.com/kr', '.co.kr', 'kr.puma', 'on.com/ko-kr', 'prospecs.com', 'kor.mizuno'];
 function shopLink(s) {
   const u = typeof SHOP === 'object' && SHOP[s.id], B = BRANDS[s.b];
