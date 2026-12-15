@@ -3,18 +3,17 @@ Nike Quest 7  https://runrepeat.com/nike-quest-7
 Nike Downshifter 14  https://runrepeat.com/nike-downshifter-14
 Nike Quest 6  https://runrepeat.com/nike-quest-6
 Nike Revolution 8  https://runrepeat.com/nike-revolution-8
+adidas Adizero EVO SL 2  https://runrepeat.com/adidas-adizero-evo-sl-2
 adidas Zenboost  https://runrepeat.com/adidas-zenboost
 adidas Supernova Rise 3 Adaptive  https://runrepeat.com/adidas-supernova-rise-3-adaptive
 adidas Response 2  https://runrepeat.com/adidas-response-2
 adidas Galaxy 8  https://runrepeat.com/adidas-galaxy-8
 adidas Galaxy 7  https://runrepeat.com/adidas-galaxy-7
 adidas Adistar 4  https://runrepeat.com/adidas-adistar-4
-adidas Adistar BYD  https://runrepeat.com/adidas-adistar-byd
 ASICS Dynablast 6  https://runrepeat.com/asics-dynablast-6
 ASICS Gel Pulse 17  https://runrepeat.com/asics-gel-pulse-17
 ASICS GT 1000 15  https://runrepeat.com/asics-gt-1000-15
 ASICS Gel Cumulus 28  https://runrepeat.com/asics-gel-cumulus-28
-ASICS Gel Pulse 16  https://runrepeat.com/asics-gel-pulse-16
 HOKA Clifton PRO  https://runrepeat.com/hoka-clifton-pro
 New Balance Fresh Foam 680 v9  https://runrepeat.com/new-balance-fresh-foam-680-v9
 New Balance Ellipse  https://runrepeat.com/new-balance-ellipse
@@ -25,6 +24,8 @@ PUMA ForeverRun Nitro  https://runrepeat.com/puma-forever-run-nitro
 Saucony Endorphin Speed 6  https://runrepeat.com/saucony-endorphin-speed-6
 Mizuno Neo Zen  https://runrepeat.com/mizuno-neo-zen
 Mizuno Wave Rider 28  https://runrepeat.com/mizuno-wave-rider-28
+Brooks Glycerin Max 3  https://runrepeat.com/brooks-glycerin-max-3
+Brooks Beast GTS 26  https://runrepeat.com/brooks-beast-gts-26
 Brooks Revel Max  https://runrepeat.com/brooks-revel-max
 Brooks Revel 9  https://runrepeat.com/brooks-revel-9
 Brooks Ghost Amp  https://runrepeat.com/brooks-ghost-amp
