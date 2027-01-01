@@ -1,4 +1,4 @@
-# 2026년 12월 기준 RunRepeat 최신 목록 중 사이트에 아직 없는 모델 (사람이 확인 후 추가)
+# 2027년 1월 기준 RunRepeat 최신 목록 중 사이트에 아직 없는 모델 (사람이 확인 후 추가)
 Nike Quest 7  https://runrepeat.com/nike-quest-7
 Nike Downshifter 14  https://runrepeat.com/nike-downshifter-14
 Nike Quest 6  https://runrepeat.com/nike-quest-6
@@ -9,6 +9,7 @@ adidas Response 2  https://runrepeat.com/adidas-response-2
 adidas Galaxy 8  https://runrepeat.com/adidas-galaxy-8
 adidas Galaxy 7  https://runrepeat.com/adidas-galaxy-7
 adidas Adistar 4  https://runrepeat.com/adidas-adistar-4
+ASICS Gel Slowcush  https://runrepeat.com/asics-gel-slowcush
 ASICS Dynablast 6  https://runrepeat.com/asics-dynablast-6
 ASICS Gel Pulse 17  https://runrepeat.com/asics-gel-pulse-17
 ASICS GT 1000 15  https://runrepeat.com/asics-gt-1000-15
@@ -30,12 +31,12 @@ Brooks Revel 9  https://runrepeat.com/brooks-revel-9
 Brooks Ghost Amp  https://runrepeat.com/brooks-ghost-amp
 Brooks Launch 12  https://runrepeat.com/brooks-launch-12
 Brooks Glycerin Flex  https://runrepeat.com/brooks-glycerin-flex
+On Cloudrunner 3 Max  https://runrepeat.com/on-cloudrunner-3-max
 On Cloudsurfer 3  https://runrepeat.com/on-cloudsurfer-3
 On Cloudmonster Void  https://runrepeat.com/on-cloudmonster-void
 On Cloudflow 5  https://runrepeat.com/on-cloudflow-5
 On Cloudsurfer Max  https://runrepeat.com/on-cloudsurfer-max
 On Cloudswift 4  https://runrepeat.com/on-cloudswift-4
-On Cloudrunner  https://runrepeat.com/on-cloudrunner
 Under Armour Surge 4  https://runrepeat.com/under-armour-surge-4
 Under Armour SlipSpeed Mega  https://runrepeat.com/under-armour-slipspeed-mega
 Under Armour Infinite Elite  https://runrepeat.com/under-armour-infinite-elite
